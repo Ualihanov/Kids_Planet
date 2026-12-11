@@ -1,0 +1,151 @@
+{
+  "catalog": {
+    "status": 200,
+    "body": {
+      "items": [
+        {
+          "category_id": 8,
+          "name": "Алғашқы сылдырмақтар · шағын нұсқа",
+          "name_ru": "Первые погремушки · мини",
+          "description": "Сәби қолына ыңғайлы, әртүрлі пішіндегі сылдырмақтар жиынтығы. Шағын нұсқа.",
+          "description_ru": "Набор погремушек разных форм, удобных для маленьких рук. Мини-версия.",
+          "price": 2990,
+          "stock": 10,
+          "min_age": 0,
+          "image": "/static/images/rattle.webp",
+          "old_price": null,
+          "popular": false,
+          "id": 16,
+          "active": true
+        },
+        {
+          "category_id": 8,
+          "name": "Алғашқы сылдырмақтар",
+          "name_ru": "Первые погремушки",
+          "description": "Сәби қолына ыңғайлы, әртүрлі пішіндегі сылдырмақтар жиынтығы.",
+          "description_ru": "Набор погремушек разных форм, удобных для маленьких рук.",
+          "price": 3990,
+          "stock": 23,
+          "min_age": 0,
+          "image": "/static/images/rattle.webp",
+          "old_price": null,
+          "popular": false,
+          "id": 15,
+          "active": true
+        },
+        {
+          "category_id": 7,
+          "name": "Көк жол талғамайтын көлік · шағын нұсқа",
+          "name_ru": "Синий внедорожник · мини",
+          "description": "Қашықтан басқару пульті және ірі дөңгелектері бар көлік. Шағын нұсқа.",
+          "description_ru": "Машинка с пультом управления и крупными колёсами. Мини-версия.",
+          "price": 14990,
+          "stock": 10,
+          "min_age": 6,
+          "image": "/static/images/rc.webp",
+          "old_price": null,
+          "popular": false,
+          "id": 14,
+          "active": true
+        },
+        {
+          "category_id": 7,
+          "name": "Көк жол талғамайтын көлік",
+          "name_ru": "Синий внедорожник",
+          "description": "Қашықтан басқару пульті және ірі дөңгелектері бар көлік.",
+          "description_ru": "Машинка с пультом управления и крупными колёсами.",
+          "price": 15990,
+          "stock": 22,
+          "min_age": 6,
+          "image": "/static/images/rc.webp",
+          "old_price": 17490,
+          "popular": false,
+          "id": 13,
+          "active": true
+        },
+        {
+          "category_id": 6,
+          "name": "Шытырман жол · шағын нұсқа",
+          "name_ru": "Тропа приключений · мини",
+          "description": "Түрлі түсті фишкалары бар, отбасыға арналған үстел ойыны. Шағын нұсқа.",
+          "description_ru": "Семейная настольная игра с разноцветными фишками. Мини-версия.",
+          "price": 7490,
+          "stock": 10,
+          "min_age": 6,
+          "image": "/static/images/game.webp",
+          "old_price": null,
+          "popular": false,
+          "id": 12,
+          "active": true
+        },
+        {
+          "category_id": 6,
+          "name": "Шытырман жол",
+          "name_ru": "Тропа приключений",
+          "description": "Түрлі түсті фишкалары бар, отбасыға арналған үстел ойыны.",
+          "description_ru": "Семейная настольная игра с разноцветными фишками.",
+          "price": 8490,
+          "stock": 21,
+          "min_age": 6,
+          "image": "/static/images/game.webp",
+          "old_price": null,
+          "popular": false,
+          "id": 11,
+          "active": true
+        },
+        {
+          "category_id": 5,
+          "name": "Айша қуыршағы · шағын нұсқа",
+          "name_ru": "Кукла Айша · мини",
+          "description": "Күлгін көйлек киген, өрілген шашы бар мата қуыршақ. Шағын нұсқа.",
+          "description_ru": "Текстильная кукла с косичками в сиреневом платье. Мини-версия.",
+          "price": 6290,
+          "stock": 10,
+          "min_age": 3,
+          "image": "/static/images/doll.webp",
+          "old_price": null,
+          "popular": false,
+          "id": 10,
+          "active": true
+        },
+        {
+          "category_id": 5,
+          "name": "Айша қуыршағы",
+          "name_ru": "Кукла Айша",
+          "description": "Күлгін көйлек киген, өрілген шашы бар мата қуыршақ.",
+          "description_ru": "Текстильная кукла с косичками в сиреневом платье.",
+          "price": 7290,
+          "stock": 20,
+          "min_age": 3,
+          "image": "/static/images/doll.webp",
+          "old_price": null,
+          "popular": false,
+          "id": 9,
+          "active": true
+        }
+      ],
+      "total": 16,
+      "page": 1,
+      "pages": 2
+    }
+  },
+  "invalidLimit": {
+    "status": 422,
+    "body": {
+      "detail": [
+        {
+          "type": "greater_than_equal",
+          "loc": [
+            "query",
+            "limit"
+          ],
+          "msg": "Input should be greater than or equal to 1",
+          "input": "0",
+          "ctx": {
+            "ge": 1
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kids Planet — балалар ойыншықтарының интернет-дүкені">
+<title>Kids Planet — ойыншықтар дүкені</title>
+<link rel="stylesheet" href="/static/css/shop.css">
+<script src="/static/js/shop.js" type="module"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-i="skip">Негізгі мазмұн</a>
+<div class="ribbon"><div class="wrap"><span data-i="ribbon">✦ &nbsp; Кішкентайларға үлкен қуаныш</span><div class="languages" aria-label="Тіл / Язык"><button type="button" data-lang="kk">ҚАЗ</button><span>·</span><button type="button" data-lang="ru">РУС</button></div></div></div>
+<header class="wrap header">
+<a class="brand" href="/" aria-label="Kids Planet"><span class="planet">&#10022;</span><span>Kids<span class="brand-blue">Planet</span><small data-i="brand">ОЙЫНШЫҚТАР ДҮКЕНІ</small></span></a>
+<form class="search" action="/catalog"><span aria-hidden="true">⌕</span><input name="q" required maxlength="120" data-placeholder="search" aria-label="Іздеу / Поиск"><button data-i="find">Іздеу</button></form>
+<div class="actions"><a id="account-link" href="/login"><span aria-hidden="true">◎</span><span data-i="login">Кіру</span></a><a id="signup-link" href="/register" data-i="register">Тіркелу</a><a href="/cart" class="cart-link"><span data-i="cart">Себет</span><b id="cart-count">0</b></a></div>
+</header>
+<nav class="navigation" aria-label="Kids Planet"><div class="wrap nav-inner">
+<a class="nav-catalog" href="/catalog"><span aria-hidden="true">☷</span> <span data-i="catalog">Каталог</span></a>
+<a href="/" data-i="home">Басты бет</a><a href="/catalog?collection=popular" data-i="popular">Танымал</a><a href="/catalog?sort=new" data-i="new">Жаңа тауарлар</a><a class="sale-link" href="/catalog?collection=sale" data-i="sale">Жеңілдіктер</a>
+</div></nav>
+<main class="wrap" id="main" tabindex="-1"><p data-i="loading">Жүктелуде…</p></main>
+<footer><div class="wrap footer-row"><a class="brand" href="/"><span class="planet">&#10022;</span><span>Kids<span class="brand-blue">Planet</span></span></a><span data-i="footer">Ойыншықтардың оқу интернет-дүкені</span><a href="/docs">API</a><span>© 2026 Kids Planet</span></div></footer>
+<div id="toast" aria-live="polite" role="status"></div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+C:\Users\Acer\Desktop\kids-planet\.deps\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+GET / -> HTTP 200
+GET /catalog -> HTTP 200
+GET /product/1 -> HTTP 200
+GET /cart -> HTTP 200
+GET /checkout -> HTTP 200
+GET /account -> HTTP 200
+GET /login -> HTTP 200
+GET /register -> HTTP 200
+GET /docs -> HTTP 200
+GET /redoc -> HTTP 200
+GET /openapi.json -> HTTP 200
+Buyer registration -> HTTP 201
+Duplicate registration -> HTTP 409
+Email validation -> HTTP 422
+Bad credentials -> HTTP 401
+Login buyer@example.com -> HTTP 200
+Admin page requires admin session -> HTTP 303
+Login admin@example.com -> HTTP 200
+Admin page opens for admin -> HTTP 200
+Catalog listing -> HTTP 200
+Product detail -> HTTP 200
+Product image -> HTTP 200
+Search and filters -> HTTP 200
+Sort and paginate -> HTTP 200
+Buyer cannot create products -> HTTP 403
+Buyer cannot list all orders -> HTTP 403
+JWT rejection -> HTTP 401
+Save a favorite -> HTTP 204
+Remove a favorite -> HTTP 204
+Review submission -> HTTP 200
+Pydantic rejects quantity 0 -> HTTP 422
+Add to cart -> HTTP 201
+Cart ownership -> HTTP 404
+Change quantity -> HTTP 200
+Insufficient stock -> HTTP 409
+Remove from cart -> HTTP 204
+Re-add for checkout -> HTTP 201
+Checkout and promo -> HTTP 201
+Empty cart prevents repeated checkout -> HTTP 409
+Order history -> HTTP 200
+Admin order queue -> HTTP 200
+Admin updates status -> HTTP 200
+Admin adds category -> HTTP 201
+Admin edits category -> HTTP 200
+Admin removes unused category -> HTTP 204
+Upload access control -> HTTP 403
+Image validation -> HTTP 422
+Admin image upload -> HTTP 201
+Pydantic rejects negative price -> HTTP 422
+Admin adds product -> HTTP 201
+Admin updates stock -> HTTP 200
+Admin removes product -> HTTP 204
+Removed product is hidden -> HTTP 404
+.
+----------------------------------------------------------------------
+Ran 1 test in 1.179s
+
+OK

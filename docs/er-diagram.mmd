@@ -1,0 +1,88 @@
+erDiagram
+    users ||--o| carts : has
+    users ||--o{ orders : places
+    users ||--o{ reviews : writes
+    users ||--o{ favorites : saves
+    categories ||--o{ products : contains
+    carts ||--o{ cart_items : contains
+    products ||--o{ cart_items : references
+    orders ||--o{ order_items : contains
+    products ||--o{ order_items : references
+    products ||--o{ reviews : receives
+    products ||--o{ favorites : references
+    promocodes o|--o{ orders : discounts
+
+    users {
+       int id PK
+       string email UK
+       string name
+       string password_hash
+       string role
+    }
+    categories {
+       int id PK
+       string name UK
+       string name_ru UK
+    }
+    products {
+       int id PK
+       int category_id FK
+       string name
+       string name_ru
+       text description
+       text description_ru
+       int price
+       int stock
+       int min_age
+       string image
+       int old_price
+       boolean popular
+       boolean active
+    }
+    carts {
+       int id PK
+       int user_id FK, UK
+    }
+    cart_items {
+       int id PK
+       int cart_id FK
+       int product_id FK
+       int quantity
+    }
+    orders {
+       int id PK
+       int user_id FK
+       string promo_code FK
+       string name
+       string phone
+       string city
+       string address
+       string status
+       int total
+       int discount
+       datetime created_at
+    }
+    order_items {
+       int id PK
+       int order_id FK
+       int product_id FK
+       string name
+       string name_ru
+       int price
+       int quantity
+    }
+    reviews {
+       int id PK
+       int user_id FK
+       int product_id FK
+       int rating
+       text comment
+    }
+    favorites {
+       int user_id PK, FK
+       int product_id PK, FK
+    }
+    promocodes {
+       string code PK
+       int percent
+    }

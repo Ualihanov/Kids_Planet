@@ -1,0 +1,6 @@
+Desktop storefront and Kazakh/Russian switch: passed
+Mobile storefront at 390px without page overflow: passed
+Registration, catalog filters, product review, favorite, cart and checkout in UI: passed
+Admin login and product upload, create, edit, delete in UI: passed
+Swagger UI Try it out / Execute and captured 422 response: passed
+Launch script and rendered ReDoc: passed
